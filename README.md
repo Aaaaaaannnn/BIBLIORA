@@ -2,7 +2,7 @@
 
 **Conhecimento sem fronteiras. Criado em Angola. Aberto ao mundo.**
 
-Protótipo 0.1 de uma biblioteca digital internacional. Site estático, responsivo, sem dependências externas.
+Protótipo 0.2 de uma biblioteca digital internacional. Site estático, responsivo, sem dependências externas.
 
 ## Executar localmente
 
@@ -17,6 +17,10 @@ Abrir http://localhost:8000.
 - Pages: branch main; framework None; comando de build vazio; directório de saída public; raiz do repositório.
 - Workers: configuração em wrangler.jsonc, com assets em public; usar npx wrangler deploy se o projecto estiver configurado como Worker. Não são necessárias chaves no código.
 - O tipo de projecto e o estado do deploy precisam de confirmação no painel Cloudflare.
+
+## Navegação 0.2
+
+Quatro abas: Início (feed da comunidade), Explorar (catálogo), Ler (obras em leitura, biblioteca pessoal e histórico) e Criar (livros, artigos e projectos). Perfil circular com fotografia, nome, biografia, país e interesses. Todos os dados continuam locais.
 
 ## Funcionalidades
 
