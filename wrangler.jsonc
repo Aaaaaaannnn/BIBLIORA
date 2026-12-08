@@ -1,0 +1,8 @@
+{
+  "name": "bibliora",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}
